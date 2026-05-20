@@ -1,0 +1,111 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  padding: 24px;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      60% 50% at 50% 40%,
+      rgba(91, 43, 217, 0.55),
+      transparent 70%
+    ),
+    radial-gradient(
+      80% 50% at 50% 100%,
+      rgba(255, 61, 242, 0.35),
+      transparent 70%
+    ),
+    rgba(5, 6, 15, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.panel {
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 24px;
+  border-radius: 24px;
+  background: linear-gradient(
+    180deg,
+    rgba(22, 21, 65, 0.85),
+    rgba(10, 11, 31, 0.85)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 30px 60px -20px rgba(91, 43, 217, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+  max-width: 340px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--tf-cyan);
+  font-weight: 700;
+}
+
+.title {
+  margin: 4px 0 0;
+  font-size: clamp(28px, 6.4vw, 36px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #ffffff 0%, #29e7ff 50%, #ff3df2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.sub {
+  margin: 0;
+  color: rgba(247, 250, 255, 0.75);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.cta {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  color: #0a0b1f;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, #c8ff3d 0%, #29e7ff 100%);
+  box-shadow:
+    0 12px 30px -8px rgba(41, 231, 255, 0.7),
+    0 0 0 1px rgba(255, 255, 255, 0.35) inset;
+  transition: filter 0.2s ease;
+}
+.cta:hover {
+  filter: brightness(1.05);
+}
+.cta:focus-visible {
+  outline: 2px solid var(--tf-white);
+  outline-offset: 3px;
+}
+
+.hint {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 4px;
+}
